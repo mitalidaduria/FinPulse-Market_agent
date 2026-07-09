@@ -12,4 +12,4 @@ An automated enterprise intelligence assistant that monitors raw macroeconomic R
 
 ## Key Engineering Challenges Solved
 **Serverless Path Isolation:** Bypassed restricted local filesystem write blocks (`LocalFilesystemAccessDeniedException`) by segregating internal metadata checkpoints to cloud-backed `dbfs:/tmp` while maintaining the raw landing space in the workspace directory.
-**Idempotency & Cost Control:** Implemented micro-batch triggers to prevent infinite compute background loops on serverless infrastructure while ensuring zero data duplication upon streaming restarts.
+**Idempotency & Cost Control:** Implemented micro-batch triggers to prevent infinite compute background loops on serverless infrastructure while ensuring zero data duplication upon streaming restarts. 
